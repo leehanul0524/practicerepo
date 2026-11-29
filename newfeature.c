@@ -3,6 +3,9 @@
 void main()
 {
 char pwd[1024];
-getcwd(pwd, sizeof(pwd));
-printf("%s\n", pwd);
+FILE *f = fopen("pwd-log.log", 'w');
+getcwd(pwd,sizeof(pwd));
+printf("print working dir:%s\n",pwd);
+fputs(%s\n",f);
+fclose(f);
 }
